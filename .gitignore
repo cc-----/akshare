@@ -2,7 +2,7 @@
 __pycache__/
 *.py[cod]
 *$py.class
-uv.lock
+# uv.lock is committed for reproducible local envs (see CLAUDE.md)
 
 # --- Distribution / Packaging ---
 build/
